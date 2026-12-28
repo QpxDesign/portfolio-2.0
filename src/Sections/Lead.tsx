@@ -32,14 +32,16 @@ export default function Lead() {
           <Cycle
             prefix={"i'm a "}
             values={[
+              "writer",
+              "hemophiliac",
               "developer",
+              "alcoholic",
               "transit enthusiast",
-              "photographer",
               "marylander",
+              "photographer",
               "graphic designer",
               "skateboarder",
               "student",
-              "human",
             ]}
             interval={5000}
             suffix={"."}

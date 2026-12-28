@@ -69,8 +69,8 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
                   width:
                     p.type === "VIDEO" && p.name !== "relieve360"
                       ? "min(90%, 30em)"
-                      : "min(50%, 10em)",
-                  objectFit: "cover",
+                      : "min(50%, 12em)",
+                  objectFit: "contain",
                 }}
               />
               <h1
