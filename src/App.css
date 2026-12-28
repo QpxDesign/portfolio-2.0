@@ -370,12 +370,14 @@ nav a:hover {
   align-items: center;
   background-color: #e2e8f0;
   display: flex;
-  height: 12em;
+  height: 30em;
   justify-content: center;
   object-fit: contain;
   padding: 1em;
   cursor: pointer;
-  width: 20em;
+  width: 40em;
+  max-width: 80vw;
+  max-height: fit-content;
 }
 
 .gallery-wrapper img:hover {
@@ -391,8 +393,8 @@ nav a:hover {
   overflow: hidden;
   z-index: 9999999999;
   flex-direction: row;
-  justify-content: center;
-  align-items: center;
+  justify-content: space-around;
+  align-items: space-around;
   position: fixed;
 }
 .slideshow-wrapper .close-icon {
@@ -436,9 +438,7 @@ nav a:hover {
   z-index: 99;
 }
 .slideshow-wrapper img {
-  width: min(75%, 50em);
-  height: 40em !important;
-  max-width: fit-content !important;
+  width: min(90vw, 50em);
   aspect-ratio: 4/3;
   height: auto;
   margin: 0 auto;

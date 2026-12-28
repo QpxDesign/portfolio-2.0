@@ -3,7 +3,7 @@
     "type": "COMP",
     "name": "locomotive",
     "title": "AmTrack: Track Amtrak Trains",
-    "blurb": "IOS Amtrak Train Tracker App with 90,000+ Downloads",
+    "blurb": "IOS Amtrak Train Tracker App with 100,000+ Downloads",
     "technologies": [
       "ReactJS",
       "Git",
@@ -19,7 +19,7 @@
   {
     "type": "COMP",
     "name": "fang",
-    "title": "fang.news: #1 Online Source for Fake News",
+    "title": "fang.news",
     "blurb": "Website for Oxy's Satirical Newspaper",
     "technologies": ["Rust", "mysql"],
     "link": "https://fang.news",
@@ -30,18 +30,9 @@
     "type": "COMP",
     "name": "ngxav",
     "title": "ngxav-rs: NGINX Log Analyzer",
-    "blurb": "A multi-threaded, deep-search capable, and intelligent NGINX log parser, written in Rust",
+    "blurb": "A multi-threaded, deep-search capable, intelligent NGINX log parser, written in Rust",
     "technologies": ["Git", "Rust"],
     "link": "https://qpxdesign.com/uI5n23",
-    "featured": true
-  },
-  {
-    "type": "COMP",
-    "name": "density_matters",
-    "title": "Density Matters",
-    "blurb": "Learn how changing the shape of your city can help change the course of climate change.",
-    "technologies": ["ReactJS", "AdobeIllustrator", "Typescript"],
-    "link": "https://densitymatters.quinnpatwardhan.com",
     "featured": true
   },
   {
@@ -55,38 +46,29 @@
   },
   {
     "type": "VIDEO",
+    "name": "forestglen",
+    "title": "Forest Glen",
+    "blurb": "120-second animation made in Cinema 4D. I modeled, texturted, and animated all assets/sets myself.",
+    "technologies": ["Cinema4D", "AdobePremiere", "AfterEffects"],
+    "link": "https://qpxdesign.com/HYhSxZ",
+    "featured": true
+  },
+  {
+    "type": "VIDEO",
+    "name": "bus",
+    "title": "The Shortest Bus Route in L.A.",
+    "blurb": "A documentary I made on the shortest bus route of L.A.",
+    "technologies": ["AdobePremiere"],
+    "link": "https://qpxdesign.com/LaKlxz",
+    "featured": true
+  },
+  {
+    "type": "VIDEO",
     "name": "relieve360",
     "title": "Relieve 360",
-    "blurb": "I 3D-Modeled and Animated a 360 Degree Toilet using Blender. Sorry.",
+    "blurb": "American Standard reveals their latest innovation: A high-tech toilet with a built in vomit bowl, among other improvements.",
     "technologies": ["Blender", "AdobePremiere"],
     "link": "https://qpxdesign.com/AVvbQr",
-    "featured": true
-  },
-  {
-    "type": "VIDEO",
-    "name": "paintyou",
-    "title": "I Must Paint You",
-    "blurb": "I edited and color-graded this video.",
-    "technologies": ["DavinciResolve", "AdobePremiere"],
-    "link": "https://qpxdesign.com/3htozd",
-    "featured": true
-  },
-  {
-    "type": "VIDEO",
-    "name": "rundown",
-    "title": "The Rundown (Intro)",
-    "blurb": "No squirrels were harmed in the making of this intro.",
-    "technologies": ["Blender", "AfterEffects"],
-    "link": "/Assets/video/rundown.mp4",
-    "featured": true
-  },
-  {
-    "type": "VIDEO",
-    "name": "localfocus",
-    "title": "Eye on Eagle Rock (Intro)",
-    "blurb": "An animated look at Oxy's campus.",
-    "technologies": ["Blender", "AdobePremiere"],
-    "link": "/Assets/video/localfocus.mp4",
     "featured": true
   },
   {
@@ -101,7 +83,7 @@
     "type": "WRITING",
     "name": "fang",
     "title": "FANG (Oxy's 80 Year Old Humor/Satire Magazine)",
-    "blurb": "Articles I've written for FANG, Oxy's humor/satire magazine. I also frequently write/design posts for our instagram, @oxy.fang (I also made the FANG website!)",
+    "blurb": "Articles I've written for FANG, Oxy's humor/satire magazine. I also write/design posts for our instagram, @oxy.fang (and I made the FANG website!)",
     "link": "https://fang.news/author/Quinn-Patwardhan",
     "featured": true
   },

@@ -1,25 +1,15 @@
 import React from "react";
 import "./App.css";
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  useParams,
-} from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./Pages/Home";
 import PhotographyGallery from "./Pages/PhotgraphyGallery";
 import GraphicGallery from "./Pages/GraphicGallery";
 import NotFoundPage from "./Pages/NotFoundPage";
 import About from "./Pages/About";
-import Blog from "./Pages/Blog";
-import BlogEditor from "./Pages/BlogEditor";
-import EditPosts from "./Pages/EditPosts";
-import Login from "./Pages/Login";
-import BlogPost from "./Pages/BlogPost";
+
 import Solutions from "./Pages/Solutions";
 import Contact from "./Pages/Contact";
 import { Helmet } from "react-helmet";
-import Projects from "./Pages/Projects";
 import AppStoreRedirecter from "./Pages/AppStoreRedirecter";
 
 function App() {
@@ -39,9 +29,6 @@ function App() {
             path="/determine-appstore/ios/:IOS_LINK/android/:ANDROID_LINK"
             element={<AppStoreRedirecter />}
           />
-          <Route path="/blog/post/:id" element={<BlogPost />} />
-          <Route path="/login/:des" element={<Login />} />
-          <Route path="/login" element={<Login />} />
           <Route path="/solutions" element={<Solutions />} />
           <Route path="/" element={<Home />} />
           <Route path="/photo-gallery" element={<PhotographyGallery />} />
@@ -52,23 +39,6 @@ function App() {
           <Route path="/404" element={<NotFoundPage />} />
           <Route path="/aboutme" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route
-            path="/blog-editor"
-            element={
-              <BlogEditor
-                postTitle={""}
-                Tags={""}
-                Blurb={""}
-                Post={""}
-                ImageURL={""}
-                Mode={""}
-                PostID={""}
-              />
-            }
-          />
-
-          <Route path="/edit-posts" element={<EditPosts />} />
-          <Route path="/blog" element={<Blog />} />
         </Routes>
       </Router>
     </>

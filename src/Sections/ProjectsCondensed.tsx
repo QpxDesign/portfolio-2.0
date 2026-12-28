@@ -1,6 +1,6 @@
 import { CondensedProjectData } from "../structs/CondensedProjectData";
-import { FaArrowRightFromBracket } from "react-icons/fa6";
 import { FaArrowTurnUp } from "react-icons/fa6";
+import ScrollContainer from "react-indiana-drag-scroll";
 
 interface ProjectsCondensedProps {
   header: String;
@@ -20,29 +20,27 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
         backgroundColor: "" + props.background,
       }}
     >
-      <h1
-        style={{ padding: ".2em 1em", paddingTop: ".75em", fontSize: "1.7rem" }}
-      >
+      <h1 style={{ padding: ".2em 1em", paddingTop: ".75em", fontSize: "2em" }}>
         {props.header}
       </h1>
       <h2
         style={{
           padding: "0em 1.2em",
-          fontSize: "1.3rem",
+          fontSize: "1.5em",
           fontWeight: 500,
           marginBottom: ".75em",
+          marginTop: "-0.2em",
         }}
       >
         {props.subheader}
       </h2>
-      <div
+      <ScrollContainer
         style={{
           display: "flex",
           margin: "0 auto",
           width: "95%",
           justifyContent: "flex-start",
           gap: "1em",
-          overflowX: "scroll",
           paddingBottom: "2em",
         }}
       >
@@ -55,22 +53,30 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
               className="vstack"
               style={{
                 cursor: "pointer",
-                minWidth: "20em",
+                minWidth: "min(75vw, 40em)",
                 background: "rgba(255, 255, 255, 0.3)",
                 padding: ".5em 1em",
                 borderRadius: "1em",
                 paddingBottom: "1em",
                 justifyContent: "space-around",
                 flex: 1,
+                maxHeight: "min(90vh, 40em)",
               }}
             >
               <img
                 src={"Assets/project-images/" + p.name + ".png"}
-                style={{ width: "50%", objectFit: "contain" }}
+                style={{
+                  width:
+                    p.type === "VIDEO" && p.name !== "relieve360"
+                      ? "min(90%, 30em)"
+                      : "min(50%, 10em)",
+                  objectFit: "cover",
+                }}
               />
               <h1
                 style={{
-                  fontSize: "1.4rem",
+                  paddingTop: "0.5em",
+                  fontSize: "1.7em",
                   fontWeight: 700,
                   textAlign: "center",
                 }}
@@ -79,9 +85,10 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
               </h1>
               <h2
                 style={{
-                  fontSize: "1.2rem",
+                  fontSize: "1.1em",
                   fontWeight: 200,
                   textAlign: "center",
+                  width: "90%",
                 }}
               >
                 {p.blurb}
@@ -89,9 +96,9 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
               <div
                 className="hstack"
                 style={{
-                  width: "100%",
+                  width: "90%",
                   flexWrap: "wrap",
-                  gap: "1em",
+                  gap: "1.5em",
                   paddingBottom: ".5em",
                   marginTop: ".75em",
                 }}
@@ -111,7 +118,7 @@ export default function ProjectsCondensed(props: ProjectsCondensedProps) {
             </div>
           );
         })}
-      </div>
+      </ScrollContainer>
     </section>
   );
 }

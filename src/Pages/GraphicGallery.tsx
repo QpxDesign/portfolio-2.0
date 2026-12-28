@@ -114,25 +114,29 @@ export default function GraphicsGallery() {
           </div>
           {graphics_key.map((graphic, index) => {
             return (
-              <div
-                className="graphic-display"
-                data-image-label={graphic.name}
-                onClick={() => {
-                  setActiveImage(index);
-
-                  toggleSlideshow(true);
-                }}
+              <a
+                href={
+                  graphic.url !== ""
+                    ? graphic.url
+                    : "Assets/graphics/" + graphic.filename
+                }
+                target="_blank"
               >
-                <img
-                  src={"Assets/graphics/" + graphic.filename}
-                  className="graphic "
-                  onContextMenu={(e) => {
-                    e.preventDefault();
-                    return false;
-                  }}
-                  alt={graphic.name}
-                />
-              </div>
+                <div
+                  className="graphic-display"
+                  data-image-label={graphic.name}
+                >
+                  <img
+                    src={"Assets/graphics/" + graphic.filename}
+                    className="graphic "
+                    onContextMenu={(e) => {
+                      e.preventDefault();
+                      return false;
+                    }}
+                    alt={graphic.name}
+                  />
+                </div>
+              </a>
             );
           })}
         </div>

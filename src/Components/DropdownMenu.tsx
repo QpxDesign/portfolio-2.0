@@ -35,23 +35,10 @@ export default function DropdownMenu() {
             Contact
           </h5>
         </Link>
-        <Link to="/blog">
-          <h5 className={activePage === "blog" ? "underline" : ""}>Blog</h5>
-        </Link>
+
         <a href="/Assets/Resume.pdf">
           <h5>Resume</h5>
         </a>
-        {isLoggedIn() ? (
-          <Link to={window.location.pathname}>
-            <h5 onClick={handleSignout} className="underline-hover">
-              Sign Out
-            </h5>
-          </Link>
-        ) : (
-          <Link to="/login">
-            <h5>Sign In</h5>
-          </Link>
-        )}
       </div>
       <BiMenuAltRight
         className="dropdown-toggle"

@@ -32,6 +32,7 @@ export default function About() {
     "AfterEffects",
     "Blender",
     "DavinciResolve",
+    "Cinema4D",
   ];
 
   return (
@@ -99,7 +100,7 @@ export default function About() {
             }}
           >
             <p>
-              I'm a rising junior at Occidental College in Los Angeles. I'm from
+              I'm a junior at Occidental College in Los Angeles. I'm from
               Kensington, M.D, and my hobbies include skateboarding, comedy,
               photography, graphic design, 3D printing, and programming. I am an
               apsiring Software Engineer and Comedy Writer. See below for some

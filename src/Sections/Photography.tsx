@@ -1,4 +1,5 @@
 import { FaArrowRightLong } from "react-icons/fa6";
+import ScrollContainer from "react-indiana-drag-scroll";
 
 export default function Photography() {
   const photos = [1, 2, 3, 4, 5, 6, 7];
@@ -16,19 +17,18 @@ export default function Photography() {
           style={{
             padding: ".2em 1em",
             paddingTop: ".75em",
-            fontSize: "1.7rem",
+            fontSize: "2.1rem",
           }}
         >
           Photography
         </h1>
-        <div
+        <ScrollContainer
           style={{
             display: "flex",
             margin: "0 auto",
             width: "95%",
             justifyContent: "flex-start",
             gap: "1em",
-            overflowX: "scroll",
             paddingBottom: "2em",
           }}
         >
@@ -80,7 +80,7 @@ export default function Photography() {
               <h1 style={{ fontSize: "2em" }}>See More</h1>
             </a>
           </div>
-        </div>
+        </ScrollContainer>
       </section>
     </>
   );

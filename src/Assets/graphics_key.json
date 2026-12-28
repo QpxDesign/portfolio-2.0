@@ -3,47 +3,94 @@
     "id": 24,
     "filename": "Nose-1.webp",
     "name": "'Uninostril' (for FANG)",
+    "url": "",
     "isFeatured": false
   },
   {
-    "id": 23,
-    "filename": "Nose-2.webp",
-    "name": "'Uninostril' (for FANG)",
-    "isFeatured": true
+    "id": 101,
+    "filename": "pyramid.png",
+    "name": "'College Student Food Pyramid' (for FANG)",
+    "url": "",
+    "isFeatured": false
   },
+
   {
     "id": 22,
     "filename": "WaterCooler.webp",
     "name": "Poster for 'The Water Cooler' (my play)",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 21,
     "filename": "Sniffing.webp",
     "name": "Lying Club Anti-AI Poster",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 20,
     "filename": "WhatYouCallIt.webp",
     "name": "Lying Club Anti-AI Poster",
+    "url": "",
+    "isFeatured": true
+  },
+  {
+    "id": 23,
+    "filename": "Nose-2.webp",
+    "name": "'Uninostril' (for FANG)",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 19,
     "filename": "McGruff.webp",
     "name": "Lying Club Poster",
+    "url": "",
     "isFeatured": true
   },
+
+  {
+    "id": 102,
+    "filename": "Tattooed_Fish.webp",
+    "name": "Tattooed Fish",
+    "url": "",
+    "isFeatured": false
+  },
+  {
+    "id": 103,
+    "filename": "Starfish.webp",
+    "name": "Starfish Powder",
+    "url": "",
+    "isFeatured": false
+  },
+  {
+    "id": 104,
+    "filename": "WaterSupply.gif",
+    "name": "Water Supply",
+    "url": "",
+    "isFeatured": false
+  },
+
+  {
+    "id": 105,
+    "filename": "Stairmaster.jpg",
+    "name": "",
+    "url": "",
+    "isFeatured": false
+  },
+
   {
     "id": 18,
     "filename": "subaru.webp",
     "name": "Subaru Impreza Hatchback Club Poster",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 17,
     "filename": "stationicon.png",
+    "url": "",
     "name": "Station Icon",
     "isFeatured": true
   },
@@ -51,102 +98,119 @@
     "id": 16,
     "filename": "lyingclub.png",
     "name": "Lying club logo",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 15,
     "filename": "locomotive.png",
     "name": "Locomotive logo",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 1,
     "filename": "CaldataLogo.png",
     "name": "Caldata Logo",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 2,
     "filename": "FistWordmark.png",
     "name": "Fist Wordmark",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 3,
     "filename": "HorizonLogoRedesign.png",
     "name": "Newspaper Logo Redesign",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 4,
     "filename": "LooseEnds.png",
     "name": "Loose Ends",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 5,
     "filename": "WaterUnderBridge.png",
     "name": "Water Under The Bridge",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 6,
     "filename": "SunAndMoon.PNG",
     "name": "Transformation from Winter to Summer",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 7,
     "filename": "Lightbulb.png",
     "name": "Light Bulb",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 8,
     "filename": "Snowflake.png",
     "name": "Snowflake",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 9,
     "filename": "DensityMatters.png",
     "name": "logo for Density Matters",
+    "url": "",
     "isFeatured": true
   },
   {
     "id": 10,
     "filename": "Leaf.png",
     "name": "Leaf",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 11,
     "filename": "BrokenHeart.png",
     "name": "BrokenHeart",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 11,
     "filename": "Hearts.png",
     "name": "Hearts",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 12,
     "filename": "Chocolates.png",
     "name": "Chocolates",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 13,
     "filename": "DDLM_Grave.png",
     "name": "DDLM_Grave",
+    "url": "",
     "isFeatured": false
   },
   {
     "id": 14,
     "filename": "Moon.png",
     "name": "Moon",
+    "url": "",
     "isFeatured": false
   }
 ]

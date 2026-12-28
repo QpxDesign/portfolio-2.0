@@ -38,8 +38,8 @@ export default function Home() {
         }
         data={projects.filter((p) => p.type === "WRITING")}
       />
-      <Photography />
       <GraphicDesign />
+      <Photography />
       <Footer />
     </div>
   );
